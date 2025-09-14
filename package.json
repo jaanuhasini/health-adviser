@@ -1,0 +1,30 @@
+{
+  "name": "health-advisor",
+  "version": "1.0.0",
+  "description": "Health Advisor web app with BMI, BMR, diet, and exercise planner",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "mongoose": "^7.8.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "keywords": [
+    "health",
+    "bmi",
+    "bmr",
+    "diet",
+    "exercise",
+    "yoga"
+  ],
+  "author": "Group 10",
+  "license": "MIT"
+}
